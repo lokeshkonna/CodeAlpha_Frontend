@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Image Gallery</title>
+  <link rel="stylesheet" href="task_1.css" />
+</head>
+<body>
+
+  <div class="gallery-container">
+    <header class="gallery-header">
+      <h1>Photo Gallery</h1>
+      
+    </header>
+
+    <div class="filter-wrapper">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="Book_Images">Book_Images</button>
+      <button class="filter-btn" data-filter="God_Images">God_Images</button>
+      <button class="filter-btn" data-filter="Animals">Animals</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item" data-category="Book_Images">
+        <img src="storybook-1.webp" alt="book-1" />
+        <div class="overlay">
+          <h3>book_1</h3>
+          <span>book_store</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="Book_Images">
+        <img src="storybook-2.webp" alt="book-2" />
+        <div class="overlay">
+          <h3>book_2</h3>
+          <span>book_store</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="Book_Images">
+        <img src="storybook-3.webp" alt="book-3" />
+        <div class="overlay">
+          <h3>book_3</h3>
+          <span>book_store</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="Book_Images">
+        <img src="storybook-4.webp" alt="book-4" />
+        <div class="overlay">
+          <h3>book_4</h3>
+          <span>book_store</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="God_Images">
+        <img src="kurukshetra.jpg" alt="god-1" />
+        <div class="overlay">
+          <h3>Lord Krishna</h3>
+          <span>Gods</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="God_Images">
+        <img src="WhatsApp Image 2026-01-26 at 2.06.54 PM.jpeg" alt="god-2" />
+        <div class="overlay">
+          <h3>Lord Narayana</h3>
+          <span>Gods</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="God_Images">
+        <img src="jagannadh.jpg" alt="god-3" />
+        <div class="overlay">
+          <h3>Lord Jagannath</h3>
+          <span>Gods</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="Animals">
+        <img src="Animal1.png" alt="animal-1" />
+        <div class="overlay">
+          <h3>white Tiger</h3>
+          <span>Animals</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="Animals">
+        <img src="Animal2.png" alt="animal-2" />
+        <div class="overlay">
+          <h3>Red Fox</h3>
+          <span>Animals</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="Animals">
+        <img src="Animal3.png" alt="animal-3" />
+        <div class="overlay">
+          <h3>Raccoon</h3>
+          <span>Animals</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close modal">&times;</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+    
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+    
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <script src="task_1.js"></script>
+</body>
+</html>
